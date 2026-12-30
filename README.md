@@ -1,6 +1,6 @@
 # Fecha Mês
 
-**Seu financeiro, do seu jeito.** Notas lançadas, budget e provisões em uma tela só, em um site que funciona dentro do Google da empresa.
+**Seu financeiro, do seu jeito.** Notas fiscais lançadas, budget e provisões em uma tela só, em um site que funciona dentro do Google da empresa.
 
 ### [Abrir a demonstração](https://sites.google.com/view/fecha-mes)
 
@@ -12,7 +12,7 @@
 
 | Empresa | O que muda |
 |---|---|
-| **Pequena, com tudo no Excel** | Ganha um sistema financeiro: notas, budget e provisões em um lugar só, com histórico de cada mudança. |
+| **Pequena, com tudo no Excel** | Ganha um sistema financeiro: notas fiscais, budget e provisões em um lugar só, com histórico de cada mudança. |
 | **Grande, com um sistema padrão** | Extrai os dados do sistema e vê como precisa: por área, projeto, fornecedor ou mês. O sistema continua sendo o oficial. |
 | **Que só permite o Google** | O site abre no Google Sites, com o login da empresa, sem servidor e sem hospedagem externa. |
 
